@@ -27,7 +27,7 @@ I've chosen DatoCMS, because a company where I've applied for an internship uses
 
 ### Why 💾 Supabase?
 
-Supabase is a sql database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
+Supabase is a SQL database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
 
 ## Projectboard
 
