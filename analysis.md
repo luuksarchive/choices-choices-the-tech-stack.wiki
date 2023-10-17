@@ -25,7 +25,7 @@ Astro is a server first framework. It is super fast and I like the way the frame
 
 I've chosen DatoCMS, because a company where I've applied for an internship uses DatoCMS. I think it would be fun to try it out.
 
-### 💾 Supabase
+### Why 💾 Supabase?
 
 Supabase is a sql database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
 
