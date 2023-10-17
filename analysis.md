@@ -6,11 +6,12 @@ For this sprint we are told to fully switch up our tech-stack. The purpose of th
 
 For my tech-stack I've chosen the next tools:
 
-| Tool       | Type                      | Website                  |
-| ---------- | ------------------------- | ------------------------ |
-| 🍙 Bun     | JavaScript Runtime        | https://bun.sh/          |
-| 🚀 Astro   | Frontend Framework        | https://astro.build/     |
-| 🟠 DatoCMS | Content Management System | https://www.datocms.com/ |
+| Tool        | Type                      | Website                  |
+| ----------- | ------------------------- | ------------------------ |
+| 🍙 Bun      | JavaScript Runtime        | https://bun.sh/          |
+| 🚀 Astro    | Frontend Framework        | https://astro.build/     |
+| 🟠 DatoCMS  | Content Management System | https://www.datocms.com/ |
+| 💾 Supabase | Database                  | https://supabase.com/    |
 
 ### Why 🍙 Bun?
 
@@ -23,6 +24,10 @@ Astro is a server first framework. It is super fast and I like the way the frame
 ### Why 🟠 DatoCMS?
 
 I've chosen DatoCMS, because a company where I've applied for an internship uses DatoCMS. I think it would be fun to try it out.
+
+### 💾 Supabase
+
+Supabase is a sql database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
 
 ## Projectboard
 
