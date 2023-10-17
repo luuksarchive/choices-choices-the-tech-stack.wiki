@@ -6,11 +6,11 @@ For this sprint we are told to fully switch up our tech-stack. The purpose of th
 
 For my tech stack I've chosen the next tools:
 
-| Tool    | Type                      |
-| ------- | ------------------------- |
-| Bun     | JavaScript Runtime        |
-| Astro   | Frontend Framework        |
-| DatoCMS | Content Management System |
+| Tool    | Type                      | Website                  |
+| ------- | ------------------------- | ------------------------ |
+| Bun     | JavaScript Runtime        | https://bun.sh/          |
+| Astro   | Frontend Framework        | https://astro.build/     |
+| DatoCMS | Content Management System | https://www.datocms.com/ |
 
 ### Why Bun?
 
