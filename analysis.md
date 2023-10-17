@@ -8,9 +8,9 @@ For my tech-stack I've chosen the next tools:
 
 | Tool    | Type                      | Website                  |
 | ------- | ------------------------- | ------------------------ |
-| Bun     | JavaScript Runtime        | https://bun.sh/          |
-| Astro   | Frontend Framework        | https://astro.build/     |
-| DatoCMS | Content Management System | https://www.datocms.com/ |
+| 🍙 Bun     | JavaScript Runtime        | https://bun.sh/          |
+| 🚀 Astro   | Frontend Framework        | https://astro.build/     |
+| 🟠 DatoCMS | Content Management System | https://www.datocms.com/ |
 
 ### Why Bun?
 
