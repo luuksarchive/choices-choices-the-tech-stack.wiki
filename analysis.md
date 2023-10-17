@@ -26,4 +26,4 @@ I've chosen DatoCMS, because a company where I've applied for an internship uses
 
 ## Projectboard
 
-Last sprint we reflected on our use of the projectboard. We talked about how we could improve it and i've looked into some ways to organize it better. We want to work with epics & stories. I've found out on the internet after some investigating that you can use [milestones](https://github.com/luukbrauckmann/sprint-15-l1/milestones) in GitHub as epics and then link issues to the milestones as stories & tasks.
+Last sprint we reflected on our use of the projectboard. We talked about how we could improve it and i've looked into some ways to organize it better. We want to work with epics & stories. I've found out on the internet after some investigating that you can use [milestones](https://github.com/luukbrauckmann/sprint-15-l1/milestones) in GitHub as epics and then link [issues](https://github.com/luukbrauckmann/sprint-15-l1/issues) to the milestones as stories & tasks.
