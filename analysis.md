@@ -23,3 +23,7 @@ Astro is a server first framework. It is super fast and I like the way the frame
 ### Why DatoCMS?
 
 I've chosen DatoCMS, because a company where I've applied for an internship uses DatoCMS. I think it would be fun to try it out.
+
+## Projectboard
+
+Last sprint we reflected on our use of the projectboard. We talked about how we could improve it and i've looked into some ways to organize it better. We want to work with epics & stories. I've found out on the internet after some investigating that you can use milestones in GitHub as epics and then link issues to the milestones as stories & tasks.
