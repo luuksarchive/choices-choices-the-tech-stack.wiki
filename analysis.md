@@ -4,7 +4,7 @@ For this sprint we are told to fully switch up our tech-stack. The purpose of th
 
 ## Tech stack
 
-For my tech stack I've chosen the next tools:
+For my tech-stack I've chosen the next tools:
 
 | Tool    | Type                      | Website                  |
 | ------- | ------------------------- | ------------------------ |
