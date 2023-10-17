@@ -6,9 +6,11 @@ For this sprint we are told to fully switch up our tech-stack. The purpose of th
 
 For my tech stack I've chosen the next tools:
 
-Bun as runtime
-Astro as framework
-DatoCMS as CMS
+| Tool    | Type                      |
+| ------- | ------------------------- |
+| Bun     | JavaScript Runtime        |
+| Astro   | Frontend Framework        |
+| DatoCMS | Content Management System |
 
 ### Why Bun?
 
@@ -18,3 +20,6 @@ Bun is new JavaScript Runtime. It's a drop in replacement for NodeJS so there sh
 
 Astro is a server first framework. It is super fast and I like the way the framework works. With the file based routing and there is by default no JavaScript. I'm most curious about how you can implement client side JavaScript to be able to subscribe to websockets for example.
 
+### Why DatoCMS?
+
+I've chosen DatoCMS, because a company where I've applied for an internship uses DatoCMS. I think it would be fun to try it out.
