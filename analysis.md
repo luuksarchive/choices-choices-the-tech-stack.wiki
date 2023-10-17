@@ -12,6 +12,7 @@ For my tech-stack I've chosen the next tools:
 | 🚀 Astro    | Frontend Framework        | https://astro.build/     |
 | 🟠 DatoCMS  | Content Management System | https://www.datocms.com/ |
 | 💾 Supabase | Database                  | https://supabase.com/    |
+| 🔼 Vercel   | Hosting                   | https://vercel.com/      |
 
 ### Why 🍙 Bun?
 
@@ -28,6 +29,10 @@ I've chosen DatoCMS, because a company where I've applied for an internship uses
 ### Why 💾 Supabase?
 
 Supabase is a SQL database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
+
+### Why 🔼 Vercel?
+
+Vercel is a simple fully featured hosting platform. It provides continuous deployment which I don't have to set op. They just do that automatically for me. I can also integrate Supabase into Vercel. This integration syncs all the environment variables automatically.
 
 ## Projectboard
 
