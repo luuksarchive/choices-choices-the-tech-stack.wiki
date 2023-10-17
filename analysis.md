@@ -14,7 +14,7 @@ For my tech-stack I've chosen the next tools:
 
 ### Why 🍙 Bun?
 
-Bun is new JavaScript Runtime. It's a drop in replacement for NodeJS so there shouldn't be any issues. Bun claims to be over 90% faster than NodeJS.
+Bun is new JavaScript Runtime. It's a drop in replacement for NodeJS so there shouldn't be any issues. Bun claims to be over 90% faster than NodeJS. The difference is that NodeJS runs on the Chrome engine. Bun runs on Apple's engine which they claim is way more optimized than Chrome's enigen.
 
 ### Why 🚀 Astro?
 
