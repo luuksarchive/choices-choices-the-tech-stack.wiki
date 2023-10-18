@@ -4,7 +4,7 @@
 
 The website is continious deployed by Vercel. Vercel deploys mulitple versions for every branch. The main branch contains te live website. You can access branches through different urls. Vercel adds a layer over the development branches in which you can select and add comments to elements like in FIgma.
 
-## DatoCMS
+## <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5baef5ca-7f10-49b9-8a66-49ce10e9970e" alt="DatoCMS" width="24" height="24"> DatoCMS
 
 All the content of the website will be hosted in DatoCMS for multu language support and/or if the content manager plans te change some texts and/or pictures in the future.
 
