@@ -15,6 +15,7 @@
 [🎨 Design](./design)  
 [🏗️ Build](./build)  
 [🌍 Integration](./integration)
+[🧪 Tests](./tests)
 
 ## 👥 Team
 
