@@ -14,6 +14,12 @@ For my tech-stack I've chosen the next tools:
 | 💾 Supabase | Database                  | https://supabase.com/    |
 | 🔼 Vercel   | Hosting                   | https://vercel.com/      |
 
+<img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/6f3040e5-5591-4db9-b3bd-eff87a92b86a" alt="Bun" width="16" height="16">
+<img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/c71483a3-babf-4461-a4ff-9e02738e2600" alt="Astro" width="16" height="16">
+<img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5baef5ca-7f10-49b9-8a66-49ce10e9970e" alt="DatoCMS" width="16" height="16">
+<img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5f9d80ab-6561-43d0-a4ac-9335c2c367b8" alt="Supabase" width="16" height="16">
+<img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/ae8aeedc-1bf6-46f7-ae1a-ca3031770ebe" alt="Vercel" width="16" height="16">
+
 ### Why 🍙 Bun?
 
 Bun is a new JavaScript Runtime. It's a drop in replacement for NodeJS so there shouldn't be any issues. Bun claims to be over 4 times faster than NodeJS. The difference is that NodeJS runs on Chrome's v8 Engine. Bun runs on Apple's JavaScriptCore Engine which they claim is way more optimised compared to Chrome's v8 Engine.
