@@ -14,23 +14,23 @@ For my tech-stack I've chosen the next tools:
 | <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5f9d80ab-6561-43d0-a4ac-9335c2c367b8" alt="Supabase" width="16" height="16"> Supabase | Database                  | https://supabase.com/    |
 | <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/ae8aeedc-1bf6-46f7-ae1a-ca3031770ebe" alt="Vercel" width="16" height="16"> Vercel   | Hosting                   | https://vercel.com/      |
 
-### Why 🍙 Bun?
+### Why <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/6f3040e5-5591-4db9-b3bd-eff87a92b86a" alt="Bun" width="16" height="16"> Bun?
 
 Bun is a new JavaScript Runtime. It's a drop in replacement for NodeJS so there shouldn't be any issues. Bun claims to be over 4 times faster than NodeJS. The difference is that NodeJS runs on Chrome's v8 Engine. Bun runs on Apple's JavaScriptCore Engine which they claim is way more optimised compared to Chrome's v8 Engine.
 
-### Why 🚀 Astro?
+### Why <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/c71483a3-babf-4461-a4ff-9e02738e2600" alt="Astro" width="16" height="16"> Astro?
 
 Astro is a server first framework. It is super fast and I like the way the framework works. With the file based routing and there is by default no JavaScript. I'm most curious about how you can implement client side JavaScript to be able to subscribe to websockets for example.
 
-### Why 🟠 DatoCMS?
+### Why <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5baef5ca-7f10-49b9-8a66-49ce10e9970e" alt="DatoCMS" width="16" height="16"> DatoCMS?
 
 I've chosen DatoCMS, because a company where I've applied for an internship uses DatoCMS. I think it would be fun to try it out.
 
-### Why 💾 Supabase?
+### Why <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5f9d80ab-6561-43d0-a4ac-9335c2c367b8" alt="Supabase" width="16" height="16"> Supabase?
 
 Supabase is a SQL database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
 
-### Why 🔼 Vercel?
+### Why <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/ae8aeedc-1bf6-46f7-ae1a-ca3031770ebe" alt="Vercel" width="16" height="16">  Vercel?
 
 Vercel is a simple fully featured hosting platform. It provides continuous deployment which I don't have to set op. They just do that automatically for me. I can also integrate Supabase into Vercel. This integration syncs all the environment variables automatically.
 
