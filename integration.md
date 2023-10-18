@@ -1,6 +1,6 @@
 # 🌍 Integration
 
-## Vercel
+## <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/ae8aeedc-1bf6-46f7-ae1a-ca3031770ebe" alt="Vercel" width="32" height="32"> Vercel
 
 The website is continious deployed by Vercel. Vercel deploys mulitple versions for every branch. The main branch contains te live website. You can access branches through different urls. Vercel adds a layer over the development branches in which you can select and add comments to elements like in FIgma.
 
