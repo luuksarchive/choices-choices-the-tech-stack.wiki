@@ -1,3 +1,13 @@
 # 🌍 Integration
 
+## Vercel
+
 The website is continious deployed by Vercel. Vercel deploys mulitple versions for every branch. The main branch contains te live website. You can access branches through different urls. Vercel adds a layer over the development branches in which you can select and add comments to elements like in FIgma.
+
+## DatoCMS
+
+All the content of the website will be hosted in DatoCMS for multu language support and/or if the content manager plans te change some texts and/or pictures in the future.
+
+## Supabase
+
+All the complex data will be stored in Supabase. Here we can manage the relations, constraints & rules. If we want the data to be real-time in the future we can always enable it whenever it's needed.
