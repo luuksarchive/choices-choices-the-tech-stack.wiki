@@ -15,8 +15,8 @@ You can import the Svelte component in an Astro template like this
 ```js
 ---
 import Dashboard from '../components/Dashboard.svelte'
-
 ---
+
 <Dashboard />
 ```
 
