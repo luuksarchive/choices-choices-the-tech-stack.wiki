@@ -9,3 +9,14 @@ During the build process I stumbled on a problem. Astro by default doesn't reall
 Here you can see a screenshot of the folder structure. In the components folder nests a Svelte component which can be included in the Astro template.
 
 <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/ad3bce07-c343-48ef-8c49-89e1d6208afb" width="200" alt="Svelte component"/>
+
+You can import the Svelte component in an Astro template like this
+
+```js
+---
+import Dashboard from '../components/Dashboard.svelte'
+
+---
+<Dashboard />
+```
+
