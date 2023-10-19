@@ -6,7 +6,7 @@ The website is continious deployed by Vercel. Vercel deploys mulitple versions f
 
 ## <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5baef5ca-7f10-49b9-8a66-49ce10e9970e" alt="DatoCMS" width="24" height="24"> DatoCMS
 
-All the content of the website will be hosted in DatoCMS for multu language support and/or if the content manager plans te change some texts and/or pictures in the future.
+All the content of the website will be hosted in DatoCMS for multi language support and/or if the content manager plans te change some texts and/or pictures in the future.
 
 ## <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5f9d80ab-6561-43d0-a4ac-9335c2c367b8" alt="Supabase" width="24" height="24"> Supabase
 
