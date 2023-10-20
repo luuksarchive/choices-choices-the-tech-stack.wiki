@@ -24,3 +24,20 @@ import Dashboard from '../components/Dashboard.svelte'
 
 To establish a connection with DatoCMS. I need to store environment variables in a .env file of the api access key. For making requests I have put a reusable fetch function in a separate file in the libs folder.
 
+![image](https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/9fd74d0d-c28f-43d8-a600-d91280f722b0)
+
+In het datocms.js bestand staat de volgende code om generiek een request te kunnen doen.
+
+```js
+export const get = (query) => fetch('https://graphql.datocms.com/', {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+    Accept: 'application/json',
+    Authorization: `Bearer ${import.meta.env.DATOCMS_API_KEY}`,
+  },
+  body: JSON.stringify({ query }),
+}).then((response) => response.json())
+```
+
+
