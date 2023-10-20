@@ -20,3 +20,7 @@ import Dashboard from '../components/Dashboard.svelte'
 <Dashboard />
 ```
 
+## <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5baef5ca-7f10-49b9-8a66-49ce10e9970e" alt="DatoCMS" width="24" height="24"> DatoCMS
+
+To establish a connection with DatoCMS. I need to store environment variables in a .env file of the api access key. For making requests I have put a reusable fetch function in a separate file in the libs folder.
+
