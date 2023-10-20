@@ -24,15 +24,19 @@ The users may experience faster response from the server.
 
 #### What's in it for the developers?
 
-The developers may experience faster response from the local server & 
-
-#### What's in it for the content managers?
-
-
+The developers may experience faster response from the local server & faster compile time.
 
 ### <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/c71483a3-babf-4461-a4ff-9e02738e2600" alt="Astro" width="16" height="16"> Why Astro?
 
 Astro is a server first framework. It is super fast and I like the way the framework works. With the file based routing and there is by default no JavaScript. I'm most curious about how you can implement client side JavaScript to be able to subscribe to websockets for example.
+
+#### What's in it for the users?
+
+Astro is very lightweight, so the users wil experience faster rendering time.
+
+#### What's in it for the developers?
+
+Astro is super simple & you can easily migrate Sveltekit components to Astro with the astro/svelte library. 
 
 ### <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5baef5ca-7f10-49b9-8a66-49ce10e9970e" alt="DatoCMS" width="16" height="16"> Why DatoCMS?
 
