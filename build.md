@@ -26,7 +26,7 @@ To establish a connection with DatoCMS. I need to store environment variables in
 
 ![image](https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/9fd74d0d-c28f-43d8-a600-d91280f722b0)
 
-The datocms.js file contains the following function. This exports a reusable function which does a request with all the correct settings.
+The datocms.js file contains the following function. This exports a reusable function which does a request to DatoCMS with all the correct settings.
 
 ```js
 export const get = (query) => fetch('https://graphql.datocms.com/', {
