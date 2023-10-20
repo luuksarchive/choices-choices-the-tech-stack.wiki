@@ -40,4 +40,16 @@ export const get = (query) => fetch('https://graphql.datocms.com/', {
 }).then((response) => response.json())
 ```
 
+## <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5f9d80ab-6561-43d0-a4ac-9335c2c367b8" alt="Supabase" width="24" height="24"> Supabase
 
+To establish a connection with Supabase. I need to store environment variables in a .env file of the api access keys. For making requests I have put a reusable fetch function in a separate file in the libs folder.
+
+![image](https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/9fd74d0d-c28f-43d8-a600-d91280f722b0)
+
+Supabase works a bit different than DatoCMS. Supabase has their own REST-API package. This makes it really easy to set up like you can see here below.
+
+```js
+import { createClient } from '@supabase/supabase-js'
+
+export const supabase = createClient(import.meta.env.NEXT_PUBLIC_SUPABASE_URL, import.meta.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)
+```
