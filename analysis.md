@@ -18,6 +18,18 @@ For my tech-stack I've chosen the next tools:
 
 Bun is a new JavaScript Runtime. It's a drop in replacement for NodeJS so there shouldn't be any issues. Bun claims to be over 4 times faster than NodeJS. The difference is that NodeJS runs on Chrome's v8 Engine. Bun runs on Apple's JavaScriptCore Engine which they claim is way more optimised compared to Chrome's v8 Engine.
 
+#### What's in it for the users?
+
+The users may experience faster response from the server.
+
+#### What's in it for the developers?
+
+The developers may experience faster response from the local server & 
+
+#### What's in it for the content managers?
+
+
+
 ### <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/c71483a3-babf-4461-a4ff-9e02738e2600" alt="Astro" width="16" height="16"> Why Astro?
 
 Astro is a server first framework. It is super fast and I like the way the framework works. With the file based routing and there is by default no JavaScript. I'm most curious about how you can implement client side JavaScript to be able to subscribe to websockets for example.
