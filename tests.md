@@ -4,6 +4,8 @@
 
 I've tried to test the performance difference between Bun & Node. Unfortunately I'm not able to find a reliable way to test the difference in performance. I've tried testing with Puppeteer, but I find it difficult to understand so I'll leave it for now and maybe look at it in the future or find another way.
 
+### Testing install script
+
 Here I ran an install script. NPM on the left en Bun to the right. It seems they almost have the same speed.
 
 ![image](https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/51e6318c-cb8a-41a9-a951-ce8d7d70152c)
