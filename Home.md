@@ -7,4 +7,19 @@
   </a>
 </h1>
 
-Welcome welcome
+[🏠 Start](./home)  
+
+## 🔃 Development Life Cycle
+
+[🔍 Analysis](./analysis)  
+[🏗️ Build](./build)  
+[🌍 Integration](./integration)  
+[🧪 Tests](./tests)
+
+## 👥 Team
+
+[👤 Luuk](https://github.com/luukbrauckmann)
+
+## ✨ Extra's
+
+[🗒️ Notes](./notes)  
