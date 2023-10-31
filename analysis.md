@@ -70,6 +70,14 @@ The developers have to create a ui where the stats keeper can input data. This m
 
 Vercel is a simple fully featured hosting platform. It provides continuous deployment which I don't have to set op. They just do that automatically for me. I can also integrate Supabase into Vercel. This integration syncs all the environment variables automatically.
 
+#### What's in it for the users?
+
+Vercel allows for server-side rendered websites. This reduces the loading time by a lot compared to client-side frameworks. Vercel also allows for speed insights which de developers can use to eliminate bottlenecks. This will improve overal user experience.
+
+#### What's in it for the developers?
+
+Vercel is a fully featured platform. There are a lot of functions and services they provide. In my case one really surprising feature they apparantly have are integrations with other services. In my case an integration with Supabase. This gave me the ability to connect Supabase to Vercel. This automatically syncs the environment variables. This is such a small, but extremely handy feature. Vercel also connects to GitHub and automatically deploys the website whenever there is a new version in the main branch. They also create test versions for different branches in which you can live test and add comments via an overlay they provide.
+
 ## Projectboard
 
 Last sprint we reflected on our use of the projectboard. We talked about how we could improve it and i've looked into some ways to organize it better. We want to work with epics & stories. I've found out on the internet after some investigating that you can use [milestones](https://github.com/luukbrauckmann/sprint-15-l1/milestones) in GitHub as epics and then link [issues](https://github.com/luukbrauckmann/sprint-15-l1/issues) to the milestones as stories & tasks.
