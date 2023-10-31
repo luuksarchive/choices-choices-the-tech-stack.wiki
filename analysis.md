@@ -42,9 +42,29 @@ Astro is super simple & you can easily migrate Sveltekit components to Astro wit
 
 I've chosen DatoCMS, because a company where I've applied for an internship uses DatoCMS. I think it would be fun to try it out.
 
+#### What's in it for the developers?
+
+DatoCMS works through the GraphQL API. GraphQL is an easy way to query content. I think it's easy to use and very clear what data you're querying. 
+
+#### What's in it for the content managers?
+
+DatoCMS has a very minimal and simple ui. It is easy to understand and work with for content managers. You can customize the colors of the ui to match the color palette of the project. You have 3 tabs. Content, Media & Schema. I think that it's very clear for content manager where to find everything & will be a pleasant experience.
+
 ### <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/5f9d80ab-6561-43d0-a4ac-9335c2c367b8" alt="Supabase" width="16" height="16"> Why Supabase?
 
 Supabase is a SQL database with all kinds of integrations. For me the most important thing is that it enables us to use real-time data.
+
+#### What's in it for the users?
+
+Supabase gives the ability to subscribe to real-time data. Users will get instant updates when the data changes. This will give keep them up to date with the latest statistics.
+
+#### What's in it for the developers?
+
+Fetching data with Supabase is very easy. They have an easy to user REST API. The downside is when you subscribe to real-time changes you have to manually update the dataset. Perhaps they can add some feature to their package in where they take care of that like Firebase does. You also have to create an input page where the stats keeper can input data, because Supabase is just a database with some features. They don't have an easy to use ui, like DatoCMS has & is not made for content managers.
+
+#### What's in it for the content managers?
+
+The developers have to create a ui where the stats keeper can input data. This means that they can make it exactly to the stats keepers liking. This can be a very pleasant experience for them.
 
 ### <img src="https://github.com/luukbrauckmann/sprint-15-l1/assets/47314813/ae8aeedc-1bf6-46f7-ae1a-ca3031770ebe" alt="Vercel" width="16" height="16"> Why  Vercel?
 
